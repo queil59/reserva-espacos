@@ -1,0 +1,61 @@
+import { StyleSheet } from 'react-native';
+
+export const colors = {
+  primary: '#1b5e20',
+  accent: '#2e7d32',
+  bg: '#f4f6f4',
+  card: '#ffffff',
+  text: '#1f2933',
+  muted: '#6b7280',
+  danger: '#c62828',
+  border: '#d1d5db',
+};
+
+export const s = StyleSheet.create({
+  container: { flex: 1, backgroundColor: colors.bg, padding: 16 },
+  center: { flex: 1, justifyContent: 'center', alignItems: 'center', backgroundColor: colors.bg },
+  titulo: { fontSize: 24, fontWeight: '800', color: colors.primary, marginBottom: 4 },
+  subtitulo: { fontSize: 14, color: colors.muted, marginBottom: 16 },
+  label: { fontSize: 13, fontWeight: '600', color: colors.text, marginBottom: 4, marginTop: 10 },
+  input: {
+    backgroundColor: '#fff',
+    borderWidth: 1,
+    borderColor: colors.border,
+    borderRadius: 8,
+    paddingHorizontal: 12,
+    paddingVertical: 10,
+    fontSize: 16,
+    color: colors.text,
+  },
+  botao: {
+    backgroundColor: colors.accent,
+    borderRadius: 8,
+    paddingVertical: 13,
+    alignItems: 'center',
+    marginTop: 16,
+  },
+  botaoTexto: { color: '#fff', fontSize: 16, fontWeight: '700' },
+  botaoSec: {
+    borderWidth: 1,
+    borderColor: colors.accent,
+    borderRadius: 8,
+    paddingVertical: 12,
+    alignItems: 'center',
+    marginTop: 10,
+  },
+  botaoSecTexto: { color: colors.accent, fontSize: 15, fontWeight: '700' },
+  link: { color: colors.accent, textAlign: 'center', marginTop: 18, fontSize: 15 },
+  erro: { color: colors.danger, marginTop: 10, fontSize: 14 },
+  card: {
+    backgroundColor: colors.card,
+    borderRadius: 10,
+    padding: 14,
+    marginBottom: 10,
+    borderWidth: 1,
+    borderColor: colors.border,
+  },
+  cardTitulo: { fontSize: 17, fontWeight: '700', color: colors.text },
+  cardTexto: { fontSize: 14, color: colors.muted, marginTop: 2 },
+  linha: { flexDirection: 'row', gap: 10, marginTop: 10 },
+  vazio: { textAlign: 'center', color: colors.muted, marginTop: 40, fontSize: 15 },
+});
