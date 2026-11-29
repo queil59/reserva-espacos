@@ -10,11 +10,12 @@ Reserva de espaços da escola. O problema: sem um controle central, dois profess
 
 ## Integrantes
 
-- Nome 1
-- Nome 2
-- Nome 3
-
-> Substitua pelos nomes da equipe.
+- Ezequiel Alves Mendes
+- Julio Ruan Fernandes dos Santos
+- Lawanne Mychelle Monteiro Sa 
+- Nathanael Alcantara de Lima Andrade
+- Paulo Henrique da Silva
+- Ray junior Amorim Silva 
 
 ## Funcionalidades
 
