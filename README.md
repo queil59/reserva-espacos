@@ -1,18 +1,17 @@
 ## Telas
 
-| Login | Cadastro |
-|---|---|
-| ![Login](prints/login.jpeg) | ![Cadastro](prints/cadastro.jpeg) |
-
-| Espaços | Reserva |
-|---|---|
-| ![Espaços](prints/espacos.jpeg) | ![Reserva](prints/reserva.jpeg) |
-
-| Horário indisponível | Minhas reservas |
-|---|---|
-| ![Horário indisponível](prints/indisponivel.jpeg) | ![Minhas reservas](prints/minhasreservas.jpeg) |
-
-O app tem 6 telas: login, cadastro, lista de espaços, formulário de reserva (criar e editar), minhas reservas e o aviso de horário indisponível.
+<table>
+  <tr>
+    <td align="center"><b>Login</b><br><img src="prints/login.jpeg" width="220"></td>
+    <td align="center"><b>Cadastro</b><br><img src="prints/cadastro.jpeg" width="220"></td>
+    <td align="center"><b>Espaços</b><br><img src="prints/espacos.jpeg" width="220"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Reserva</b><br><img src="prints/reserva.jpeg" width="220"></td>
+    <td align="center"><b>Horário indisponível</b><br><img src="prints/indisponivel.jpeg" width="220"></td>
+    <td align="center"><b>Minhas reservas</b><br><img src="prints/minhasreservas.jpeg" width="220"></td>
+  </tr>
+</table>
 
 ## Como executar
 
