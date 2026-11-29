@@ -17,8 +17,6 @@ Reserva de espaços da escola. O problema: sem um controle central, dois profess
 - Paulo Henrique da Silva
 - Ray junior Amorim Silva 
 
-> Substitua pelos nomes da equipe.
-
 ## Funcionalidades
 
 - Cadastro, login e logout com **Firebase Authentication** (e-mail e senha)
