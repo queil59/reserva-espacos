@@ -1,10 +1,9 @@
-# Aprendizados - Lawanne
-
-## O que fiz
-Participei do desenvolvimento do projeto Reserva de Espaços e acompanhei as atividades realizadas pela equipe.
-
-## O que aprendi
-Aprendi a utilizar o GitHub, criar arquivos, realizar commits e trabalhar em equipe utilizando Pull Requests.
-
-## Dificuldade
-Tive dificuldade inicialmente para entender o funcionamento do GitHub e o processo de envio das alterações.
+O que fiz
+Estudei e testei o CRUD de reservas no Cloud Firestore: criar, listar, editar e excluir.
+O que aprendi
+Como o Firestore organiza os dados em coleções (espacos e reservas) e documentos.
+Como gravar (addDoc), alterar (updateDoc) e apagar (deleteDoc) documentos.
+Como a listagem atualiza sozinha na tela, em tempo real, com onSnapshot.
+Que cada reserva guarda o uid do dono, para que cada usuário veja apenas as próprias reservas.
+Dificuldade
+Entender como filtrar os dados por usuário (where) e manter a lista atualizada sem recarregar a tela.
